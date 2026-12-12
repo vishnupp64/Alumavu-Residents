@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Alumavu Residents",
+    "slug": "alumavu-residents",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#065F46"
+    },
+    "android": {
+      "package": "com.alumavu.residents",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#065F46"
+      },
+      "usesCleartextTraffic": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": [
+        "INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    }
+  }
+}
